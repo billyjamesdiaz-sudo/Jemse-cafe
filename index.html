@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="jemsé café is a neighborhood coffee shop for seasonal coffee, fresh pastries, and slow mornings.">
+  <title>jemsé café | Coffee, slowly made</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Freshly brewed daily · Tuesday–Sunday · 7:00 AM–8:00 PM</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="jemsé café home">
+      <span class="brand-symbol" aria-hidden="true">
+        <span>J</span><span class="brand-amp">•</span><span>C</span>
+      </span>
+      <span class="brand-wordmark">jemsé <i>café</i></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">Our story</a>
+      <a href="#services">Menu</a>
+      <a href="#gallery">Journal</a>
+      <a href="#feedback">Notes</a>
+      <a href="#contact">Visit</a>
+    </nav>
+    <button class="cart-button" type="button" aria-label="Open order list">
+      <span>My order</span><strong class="cart-count">0</strong>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="kicker">A neighborhood coffee room</p>
+        <h1>Coffee,<br><i>slowly made.</i></h1>
+        <p>Seasonal beans, warm bakes, and a quiet place to begin your day.</p>
+        <div class="hero-actions">
+          <a class="button" href="#services">See today's menu</a>
+          <a class="underlink" href="#contact">Find our corner ↘</a>
+        </div>
+      </div>
+      <figure class="hero-photo reveal">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=88" alt="Warm coffee shop interior">
+        <figcaption>
+          <span>Surallah, South Cotabato</span>
+          <strong>Est. 2026</strong>
+        </figcaption>
+      </figure>
+      <aside class="hero-note reveal">
+        <span>Today’s pour</span>
+        <strong>Single-origin<br>from Mindanao</strong>
+        <small>Bright · Honey · Cocoa</small>
+      </aside>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-index reveal">01 / Our story</div>
+      <div class="manifesto-copy reveal">
+        <p class="kicker">The daily ritual</p>
+        <h2>Good coffee has a way of making the <i>ordinary feel generous.</i></h2>
+      </div>
+      <div class="manifesto-detail reveal">
+        <p>We built jemsé café as a place to pause. Our coffee is sourced with care, roasted for clarity, and brewed to suit the moment—not a trend.</p>
+        <a class="underlink" href="#gallery">Inside the shop ↘</a>
+      </div>
+      <div class="principles reveal">
+        <article><span>01</span><h3>Thoughtful sourcing</h3><p>Seasonal coffees chosen for character, traceability, and a gentle footprint.</p></article>
+        <article><span>02</span><h3>Unhurried brewing</h3><p>Every cup receives the time and attention it deserves.</p></article>
+        <article><span>03</span><h3>Warm hospitality</h3><p>Good mornings begin with familiar faces and a table that feels yours.</p></article>
+      </div>
+    </section>
+
+    <section class="menu-section" id="services">
+      <div class="menu-heading reveal">
+        <p class="kicker">The menu / No. 01</p>
+        <h2>Made for this <i>moment.</i></h2>
+        <p>Choose a cup or a bake, then add it to your pickup order.</p>
+      </div>
+
+      <div class="service-tools reveal">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="service-search" type="search" placeholder="Find something..." aria-label="Search the menu">
+        </label>
+        <div class="filter-buttons" role="group" aria-label="Filter menu">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="coffee">Coffee</button>
+          <button class="filter-button" type="button" data-filter="cold">Cold</button>
+          <button class="filter-button" type="button" data-filter="bakes">Bakes</button>
+        </div>
+      </div>
+
+      <div class="service-grid" id="service-grid">
+        <article class="service-card reveal" data-category="coffee" data-name="house espresso">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=1000&q=85" alt="House espresso"></div>
+          <div class="service-content">
+            <span class="service-number">01</span>
+            <div><p class="menu-label">Hot coffee</p><h3>House Espresso</h3><p>Rich and balanced with chocolate and caramel notes.</p></div>
+            <div class="service-footer">
+              <strong>₱120</strong>
+              <div class="quantity-control" aria-label="House Espresso quantity">
+                <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button><span class="quantity">1</span><button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="add-button" type="button" data-service="House Espresso" data-price="120">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-category="coffee" data-name="hand poured">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85" alt="Hand-poured coffee"></div>
+          <div class="service-content">
+            <span class="service-number">02</span>
+            <div><p class="menu-label">Slow brew</p><h3>Hand-Poured Coffee</h3><p>A bright seasonal origin brewed for a clean, delicate finish.</p></div>
+            <div class="service-footer">
+              <strong>₱160</strong>
+              <div class="quantity-control" aria-label="Hand-Poured Coffee quantity">
+                <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button><span class="quantity">1</span><button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="add-button" type="button" data-service="Hand-Poured Coffee" data-price="160">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-category="cold" data-name="vanilla cold brew">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1000&q=85" alt="Vanilla cold brew"></div>
+          <div class="service-content">
+            <span class="service-number">03</span>
+            <div><p class="menu-label">Cold coffee</p><h3>Vanilla Cold Brew</h3><p>Slow-steeped coffee, house vanilla cream, and plenty of ice.</p></div>
+            <div class="service-footer">
+              <strong>₱180</strong>
+              <div class="quantity-control" aria-label="Vanilla Cold Brew quantity">
+                <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button><span class="quantity">1</span><button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="add-button" type="button" data-service="Vanilla Cold Brew" data-price="180">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal" data-category="bakes" data-name="butter croissant">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Butter croissants"></div>
+          <div class="service-content">
+            <span class="service-number">04</span>
+            <div><p class="menu-label">From the oven</p><h3>Butter Croissant</h3><p>Flaky golden layers, cultured butter, and a honey glaze.</p></div>
+            <div class="service-footer">
+              <strong>₱140</strong>
+              <div class="quantity-control" aria-label="Butter Croissant quantity">
+                <button type="button" class="quantity-minus" aria-label="Decrease quantity">−</button><span class="quantity">1</span><button type="button" class="quantity-plus" aria-label="Increase quantity">+</button>
+              </div>
+              <button class="add-button" type="button" data-service="Butter Croissant" data-price="140">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-message" hidden>No menu items match your search.</p>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="gallery-heading reveal">
+        <p class="kicker">Coffee journal / No. 02</p>
+        <h2>A few things worth <i>lingering over.</i></h2>
+        <div class="carousel-controls">
+          <button class="carousel-prev" type="button" aria-label="Previous gallery image">←</button>
+          <button class="carousel-next" type="button" aria-label="Next gallery image">→</button>
+        </div>
+      </div>
+      <div class="carousel reveal" aria-label="Coffee shop gallery">
+        <div class="carousel-track">
+          <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=85" alt="Fresh coffee in a ceramic cup"><figcaption>One cup, carefully made</figcaption></figure>
+          <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85" alt="Coffee shop interior"><figcaption>A room for slow mornings</figcaption></figure>
+          <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85" alt="Fresh pastries"><figcaption>Baked before the doors open</figcaption></figure>
+          <figure class="carousel-slide"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" alt="Coffee brewing"><figcaption>Time is part of the recipe</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback" id="feedback">
+      <div class="feedback-copy reveal">
+        <p class="kicker">Guest notes</p>
+        <blockquote id="testimonial-text">“The espresso is always balanced, the room feels welcoming, and the staff remember my usual order.”</blockquote>
+        <div><strong id="testimonial-name">Miguel R.</strong><span id="testimonial-meta">Local guide · 3 years as a regular</span></div>
+        <div class="testimonial-dots" aria-label="Choose testimonial">
+          <button class="testimonial-dot active" type="button" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" type="button" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" type="button" data-index="2" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+      <form class="feedback-form reveal" id="feedback-form">
+        <p class="kicker">Leave a note</p>
+        <h3>How did your visit feel?</h3>
+        <label>Your name<input type="text" name="name" required placeholder="Full name"></label>
+        <label>Rating<select name="rating" required><option value="">Choose a rating</option><option value="5">5 — Excellent</option><option value="4">4 — Very good</option><option value="3">3 — Good</option><option value="2">2 — Fair</option><option value="1">1 — Needs improvement</option></select></label>
+        <label>Your note<textarea name="feedback" required rows="4" placeholder="Tell us about your visit"></textarea></label>
+        <button class="button" type="submit">Send your note</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-heading reveal">
+        <p class="kicker">Come by / Say hello</p>
+        <h2>Your corner is <i>waiting.</i></h2>
+      </div>
+      <div class="contact-details reveal">
+        <div><span>Visit</span><p>Surallah<br>South Cotabato, Philippines</p></div>
+        <div><span>Call</span><p><a href="tel:+639123456789">+63 912 345 6789</a></p></div>
+        <div><span>Email</span><p><a href="mailto:hello@jemsecafe.ph">hello@jemsecafe.ph</a></p></div>
+      </div>
+      <form class="inquiry-form reveal" id="inquiry-form">
+        <p class="kicker">Pickup request</p>
+        <div class="form-row">
+          <label>Full name<input type="text" name="name" required placeholder="Your name"></label>
+          <label>Phone number<input type="tel" name="phone" required placeholder="+63..."></label>
+        </div>
+        <label>Email address<input type="email" name="email" required placeholder="you@email.com"></label>
+        <label>Order<select name="service" required><option value="">Choose a menu item</option><option>House Espresso</option><option>Hand-Poured Coffee</option><option>Vanilla Cold Brew</option><option>Butter Croissant</option></select></label>
+        <label>Preferred date<input type="date" name="date" required></label>
+        <label>Message<textarea name="message" rows="3" placeholder="Anything we should know?"></textarea></label>
+        <button class="button" type="submit">Request pickup</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <div class="map reveal"><iframe title="jemsé café location map" src="https://www.google.com/maps?q=6.3745264,124.7475595&z=12&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top" aria-label="jemsé café, back to top">
+      <span class="brand-symbol" aria-hidden="true">
+        <span>J</span><span class="brand-amp">•</span><span>C</span>
+      </span>
+      <span class="brand-wordmark">jemsé <i>café</i></span>
+    </a>
+    <p>Thoughtful coffee. Warm company.</p>
+    <div class="footer-links"><a href="#services">Menu</a><a href="#gallery">Journal</a><a href="#contact">Visit</a></div>
+    <small>© <span id="year"></span> jemsé café</small>
+  </footer>
+
+  <aside class="cart-panel" aria-hidden="true">
+    <div class="cart-header"><div><p class="kicker">Your selection</p><h2>Pickup order</h2></div><button class="cart-close" type="button" aria-label="Close order list">×</button></div>
+    <div class="cart-items"><p class="cart-empty">No menu items added yet.</p></div>
+    <div class="cart-summary"><div><span>Estimated total</span><strong id="cart-total">₱0</strong></div><button class="button cart-checkout" type="button">Continue to pickup request</button></div>
+  </aside>
+  <div class="cart-overlay"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
